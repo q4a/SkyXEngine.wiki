@@ -8,3 +8,5 @@ https://rm.dev.ds-servers.com/issues/404 - Портировать движок �
 
 https://rm.dev.ds-servers.com/issues/517 - одновременная работа в нескольких средах разработки.
 
+https://rm.dev.ds-servers.com/issues/402 - Сделать реализацию под OpenGL
+
