@@ -1,6 +1,8 @@
 Welcome to the SkyXEngine wiki!
 
-Общая информация:
+Интересные задачи и ошибки:
+
+https://rm.dev.ds-servers.com/issues/521 - Отсутствует определение D3D_FEATURE_LEVEL_11_1 в заголовочных файлах в репозитории
 
 https://rm.dev.ds-servers.com/issues/520 - обновление до PlatformToolset v140_xp
 
